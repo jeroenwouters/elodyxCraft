@@ -1,0 +1,21 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 28bd4654-9bad-4b36-b115-84a432a454cc # Detail
+handle: erfgoed
+maxAuthors: 1
+name: Erfgoed
+previewTargets:
+  -
+    label: 'Primary entry page'
+    refresh: '1'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  61d89ad9-e46e-4ee0-80ca-de81c5fa2786: # elodySite
+    enabledByDefault: true
+    hasUrls: true
+    template: erfgoed/_entry.twig
+    uriFormat: 'erfgoed/{slug}'
+type: channel

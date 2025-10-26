@@ -1,0 +1,12 @@
+handle: relatedErfgoed
+instructions: null
+name: 'Gerelateerd erfgoed'
+searchable: false
+settings:
+  limit: 6
+  selectionLabel: 'Kies gerelateerde erfgoeden'
+  sources:
+    - 'section:bc393b3a-997e-4b5a-8ee2-b51e683b031a' # Erfgoed
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Entries

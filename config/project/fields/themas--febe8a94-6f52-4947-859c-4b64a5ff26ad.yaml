@@ -1,0 +1,12 @@
+handle: themas
+instructions: null
+name: Thema’s
+searchable: false
+settings:
+  branchLimit: null
+  limit: null
+  selectionLabel: 'Selecteer thema’s'
+  source: 'group:f439ec2a-9e25-4848-9d81-1f69de39b199'
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Categories

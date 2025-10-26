@@ -1,0 +1,7 @@
+handle: inventarisLink
+instructions: null
+name: Inventaris-link
+searchable: true
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Url

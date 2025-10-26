@@ -1,0 +1,159 @@
+color: null
+description: null
+fieldLayouts:
+  6d2e0748-ddba-445c-9993-ed64118be2b7:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-10-22T13:16:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: c30687fb-d94e-492c-8024-951d01278fcc # Intro
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6d4d9050-1b5b-4a6d-9d66-fb70a5c22458
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-10-22T13:57:09+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: ea65c24a-2c9a-471c-9a85-c88f2e31387d # Elody picker 
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b6cd729a-b174-46bc-9113-263aa8d81b23
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-10-22T13:16:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: bf8d53db-93fe-4ee9-abed-528d65fe06d3 # Beschrijving
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 15d6febf-9616-42fb-a3e3-f5723eec38bd
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-10-22T13:16:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 2db26763-cb75-4d38-8454-8a5aa57f50f2 # Gerelateerd erfgoed
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b79bad89-22d5-4eca-a37f-64b0ee4fb4b9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-10-22T13:16:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: febe8a94-6f52-4947-859c-4b64a5ff26ad # Thema’s
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: df57caad-0d1e-4809-bcf6-1c061e3d62a7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-10-22T13:16:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 8980f92f-d7c1-460d-941f-fe61740f55bf # Locatie
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 527a20b4-34e9-4f14-ab9c-e394fff35bb1
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-10-22T13:16:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: db431a01-fe8a-4a81-aa07-1b691b474a3f # Inzenders
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2abda63c-f43e-4f37-933a-a470ac1cb531
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-10-22T13:16:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 4b807e10-8293-4645-89ee-4b84b058ea7c # Trefwoorden
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 69fc2583-56d7-4f38-a1a5-6bacf6cc32bf
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: d5f07023-7b97-4fc3-82d3-eaa48963ccc9
+        userCondition: null
+handle: detail
+hasTitleField: false
+icon: null
+name: Detail
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

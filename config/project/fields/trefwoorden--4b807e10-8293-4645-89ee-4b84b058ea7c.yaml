@@ -1,0 +1,10 @@
+handle: trefwoorden
+instructions: null
+name: Trefwoorden
+searchable: false
+settings:
+  limit: null
+  source: 'taggroup:682e2f07-1066-436e-b2cb-61b9a5444077'
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Tags

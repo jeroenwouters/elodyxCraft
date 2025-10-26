@@ -1,0 +1,8 @@
+columnSuffix: null
+handle: elodyPicker
+instructions: null
+name: 'Elody picker '
+searchable: false
+translationKeyFormat: null
+translationMethod: none
+type: modules\elody\fields\ElodyPickerField

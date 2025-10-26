@@ -1,0 +1,9 @@
+handle: elodyHeroUuid
+instructions: 'Plak hier de Elody UUID van de hoofdfoto'
+name: 'Hoofdafbeelding UUID (Elody)'
+searchable: true
+settings:
+  multiline: false
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\PlainText

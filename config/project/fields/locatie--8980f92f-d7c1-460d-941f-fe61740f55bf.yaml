@@ -1,0 +1,12 @@
+handle: locatie
+instructions: null
+name: Locatie
+searchable: false
+settings:
+  branchLimit: null
+  limit: null
+  selectionLabel: 'Selecteer regio’s'
+  source: 'group:43b683ef-f024-41b9-a5eb-58c42adace64'
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Categories

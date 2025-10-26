@@ -1,0 +1,26 @@
+handle: inzenders
+instructions: null
+name: Inzenders
+searchable: false
+settings:
+  columns:
+    -
+      handle: naam
+      heading: Naam
+      type: singleline
+      width: ''
+    -
+      handle: organisatie
+      heading: Organisatie
+      type: singleline
+      width: ''
+    -
+      handle: website
+      heading: Website
+      type: url
+      width: ''
+  maxRows: null
+  minRows: 0
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Table

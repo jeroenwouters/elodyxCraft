@@ -1,0 +1,10 @@
+handle: elodyGallery
+instructions: null
+name: 'Galerij (Elody)'
+searchable: false
+settings:
+  maxBlocks: null
+  minBlocks: 0
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

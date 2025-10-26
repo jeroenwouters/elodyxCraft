@@ -1,0 +1,16 @@
+handle: bijlagen
+instructions: 'Upload enkel PDF-bijlagen'
+name: 'Bijlagen (PDF)'
+searchable: false
+settings:
+  allowUploads: true
+  allowedKinds:
+    - pdf
+  limit: null
+  restrictFiles: true
+  sources:
+    - 'volume:070120df-bcb6-4cd8-9802-a69f0931643e'
+  viewMode: large
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Assets

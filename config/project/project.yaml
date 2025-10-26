@@ -1,0 +1,39 @@
+dateModified: 1761237098
+email:
+  fromEmail: jeroen.wouters@inuits.eu
+  fromName: elody
+  transportType: craft\mail\transportadapters\Sendmail
+meta:
+  __names__:
+    1da32408-d178-4a81-abdd-21940f588fc4: elody # elody
+    2db26763-cb75-4d38-8454-8a5aa57f50f2: 'Gerelateerd erfgoed' # Gerelateerd erfgoed
+    3e5ec795-cb53-494e-8211-f772462dfe39: Inventaris-link # Inventaris-link
+    4b807e10-8293-4645-89ee-4b84b058ea7c: Trefwoorden # Trefwoorden
+    6f762528-0934-4eb4-8889-e87d9ec7c5b5: Erfgoed # Erfgoed
+    28bd4654-9bad-4b36-b115-84a432a454cc: Detail # Detail
+    61d89ad9-e46e-4ee0-80ca-de81c5fa2786: elodySite # elodySite
+    8980f92f-d7c1-460d-941f-fe61740f55bf: Locatie # Locatie
+    066329be-9b7f-4778-8b56-9388aaeced9c: 'Public Schema' # Public Schema
+    b18e1207-d287-4a94-976b-a1e04306d8f3: 'Hoofdafbeelding UUID (Elody)' # Hoofdafbeelding UUID (Elody)
+    bc393b3a-997e-4b5a-8ee2-b51e683b031a: Erfgoed # Erfgoed
+    bf8d53db-93fe-4ee9-abed-528d65fe06d3: Beschrijving # Beschrijving
+    c30687fb-d94e-492c-8024-951d01278fcc: Intro # Intro
+    c62157d1-aee6-41bd-9190-eb7d0da73b7e: Detail # Detail
+    d82c1c4d-c419-4b75-bb9c-edf9fef92018: 'Galerij (Elody)' # Galerij (Elody)
+    dab99f61-c95b-4920-9b00-8f5262fb0d9a: 'Bijlagen (PDF)' # Bijlagen (PDF)
+    db431a01-fe8a-4a81-aa07-1b691b474a3f: Inzenders # Inzenders
+    ea65c24a-2c9a-471c-9a85-c88f2e31387d: 'Elody picker ' # Elody picker 
+    febe8a94-6f52-4947-859c-4b64a5ff26ad: Thema’s # Thema’s
+system:
+  edition: solo
+  live: true
+  name: elody
+  schemaVersion: 5.8.0.3
+  timeZone: America/Los_Angeles
+users:
+  allowPublicRegistration: false
+  defaultGroup: null
+  photoSubpath: null
+  photoVolumeUid: null
+  require2fa: false
+  requireEmailVerification: true

@@ -1,0 +1,82 @@
+<div class="elody-field" data-elody-field style="display:block; max-width:100%; position:relative;">
+
+  {# altijd een mirador-wrapper in de DOM #}
+  {% set miradorId = 'mirador-' ~ random() %}
+  <div
+    class="mirador-wrapper"
+    style="
+      position:relative;
+      width:100%;
+      height:50vh;
+      border:1px solid #ccc;
+      border-radius:4px;
+      background:#000;
+      overflow:hidden;
+      margin-bottom:12px;
+      z-index:1;
+    "
+  >
+    <div
+      id="{{ miradorId }}"
+      class="elody-mirador"
+      data-mirador-container
+      {% if value %}
+        data-mirador-manifest="{{ cpUrl('elody/manifest', { id: value }) }}"
+      {% endif %}
+      style="
+        position:absolute;
+        inset:0;
+        width:100%;
+        height:100%;
+      "
+    ></div>
+
+    {% if not value %}
+      <div style="
+        position:absolute;
+        inset:0;
+        color:#fff;
+        font-size:12px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+        padding:1rem;
+        opacity:.6;
+        pointer-events:none;
+      ">
+        Nog geen item geselecteerd.
+      </div>
+    {% endif %}
+  </div>
+
+  <div style="position:relative; z-index:2; margin-bottom:12px;">
+    <button type="button" class="btn" data-elody-open>Zoek in Elody…</button>
+  </div>
+
+  {# Overlay + modal blijven #}
+  <div class="elody-overlay" data-elody-overlay style="display:none;"></div>
+
+  <div class="elody-modal" data-elody-modal style="display:none;">
+    <header class="flex" style="justify-content:space-between;align-items:center;">
+      <h3>Zoeken in Elody</h3>
+      <button type="button" class="btn" data-elody-close>Sluiten</button>
+    </header>
+
+    <div class="flex" style="gap:8px;margin-top:8px;">
+      <input
+        type="text"
+        class="text fullwidth"
+        placeholder="zoekterm…"
+        data-elody-q
+      >
+      <button type="button" class="btn" data-elody-go>Zoek</button>
+    </div>
+
+    <ul
+      class="results"
+      data-elody-results
+      style="margin-top:12px;max-height:320px;overflow:auto; padding-left:0;"
+    ></ul>
+  </div>
+</div>

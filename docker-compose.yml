@@ -1,0 +1,42 @@
+version: "3.6"
+services:
+  web:
+    image: craftcms/nginx:8.2-dev
+    ports:
+      - "8080:8080"
+    env_file: .env
+    networks:
+      - elody
+    volumes:
+      - .:/app
+    depends_on:
+      - db
+
+  console:
+    image: craftcms/cli:8.2-dev
+    env_file: .env
+    networks:
+      - elody
+    volumes:
+      - .:/app
+    depends_on:
+      - db
+
+  db:
+    image: postgres:13-alpine
+    networks:
+      - elody
+    environment:
+      POSTGRES_DB: craft
+      POSTGRES_USER: craft
+      POSTGRES_PASSWORD: secret
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+volumes:
+  db_data:
+
+networks:
+  traefik:
+  elody:
+    name: elody

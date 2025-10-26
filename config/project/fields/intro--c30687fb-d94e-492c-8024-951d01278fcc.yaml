@@ -1,0 +1,10 @@
+handle: intro
+instructions: 'Korte inleiding bovenaan'
+name: Intro
+searchable: true
+settings:
+  initialRows: 3
+  multiline: true
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\PlainText

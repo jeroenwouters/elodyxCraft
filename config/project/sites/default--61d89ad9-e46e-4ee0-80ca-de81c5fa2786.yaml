@@ -1,0 +1,9 @@
+baseUrl: $PRIMARY_SITE_URL
+enabled: true
+handle: default
+hasUrls: true
+language: nl-BE
+name: elodySite
+primary: true
+siteGroup: 1da32408-d178-4a81-abdd-21940f588fc4 # elody
+sortOrder: 1

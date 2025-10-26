@@ -1,0 +1,56 @@
+.elody-overlay {
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.35);
+  z-index:1000;
+}
+
+.elody-modal {
+  display:none;
+  position:fixed;
+  z-index:1001;
+  left:50%;
+  top:20%;
+  transform:translateX(-50%);
+  background:#fff;
+  padding:16px;
+  border-radius:8px;
+  min-width:520px;max-width:50vw;
+  box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.elody-modal header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:8px;
+}
+
+.elody-modal .results {
+  max-height:300px;
+  overflow:auto;
+  margin-top:12px;
+}
+
+.elody-result {
+  list-style:none;
+  margin:0 0 8px 0;
+}
+
+.elody-result .btn.select {
+  width:100%;
+  text-align:left;
+}
+
+.elody-field > div {
+  width:100%;
+  display:inline-block;
+}
+
+/* Wrapper rond Mirador preview */
+.mirador-wrapper {
+  position:relative;
+  overflow:hidden;
+}
+

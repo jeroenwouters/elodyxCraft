@@ -1,0 +1,10 @@
+handle: beschrijving
+instructions: 'Hoofdtekst (rich text plugin kan later)'
+name: Beschrijving
+searchable: true
+settings:
+  initialRows: 8
+  multiline: true
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\PlainText
